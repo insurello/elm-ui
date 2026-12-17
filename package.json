@@ -24,7 +24,7 @@
   },
   "homepage": "https://github.com/mdgriffith/elm-ui#readme",
   "overrides": {
-    "cross-spawn": ">=6.0.6"
+    "cross-spawn": "^7.1.2"
   },
   "dependencies": {
     "chalk": "^2.4.2",
